@@ -59,7 +59,7 @@ My work focuses on full-stack development, SaaS architecture, mobile engineering
 
 | Application | Description | Platform |
 |:--|:--|:--|
-| **[Application Name]** | [Short application description] | [Google Play](#) · [App Store](#) |
+| **[Hidrobil]** | [This application is a engineering tools] | [Google Play](https://play.google.com/store/apps/details?id=com.hidrolik.bilimi&hl=tr) · [App Store](https://apps.apple.com/tr/app/hidrobil/id6756845471) |
 | **[Application Name]** | [Short application description] | [Google Play](#) · [App Store](#) |
 
 ---
