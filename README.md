@@ -59,9 +59,9 @@ My work focuses on full-stack development, SaaS architecture, mobile engineering
 
 | Application | Description | Platform |
 |:--|:--|:--|
-| **Hidrobil** | [This application is a engineering tools] | [Google Play](https://play.google.com/store/apps/details?id=com.hidrolik.bilimi&hl=tr) · [App Store](https://apps.apple.com/tr/app/hidrobil/id6756845471) |
+| **[Hidrobil]** | [This application is a engineering tools] | [Google Play](https://play.google.com/store/apps/details?id=com.hidrolik.bilimi&hl=tr) · [App Store](https://apps.apple.com/tr/app/hidrobil/id6756845471) |
 
-| **LumiBlock** | [This application is a block game.] | [Google Play](https://play.google.com/store/apps/details?id=com.furkantemelci.lumiblock&pcampaignid=web_share) · [App Store](#) |
+| **[LumiBlock]** | [This application is a block game.] | [Google Play](https://play.google.com/store/apps/details?id=com.furkantemelci.lumiblock&pcampaignid=web_share) · [App Store](#) |
 
 | **[Application Name]** | [Short application description] | [Google Play](#) · [App Store](#) |
 
