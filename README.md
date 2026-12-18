@@ -1,5 +1,5 @@
-# Furkan Yüksel Temelci
-
+# Hello, my name is Furkan. I’m a computer engineer. I develop digital solutions for businesses. I think developing things is a lot of fun. I hope we’ll develop many more things. If you have an idea and want to bring it to life, I’m the right person for the job.
+<!--
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1500&color=0D9488&center=true&vCenter=true&width=650&lines=Computer+Engineer+%7C+MSc+Student;Software+Developer+%26+Founder;Building+Web+Platforms+%26+Mobile+Applications;Engineering+AI-Powered+Digital+Products" />
 </p>
@@ -63,10 +63,13 @@ My work focuses on full-stack development, SaaS architecture, mobile engineering
 | **LumiBlock** | This application is a block game. | [Google Play](https://play.google.com/store/apps/details?id=com.furkantemelci.lumiblock&pcampaignid=web_share) · [App Store](#) |
 | **Burç Rehberim** | [This app is a horoscope app] | [Google Play](https://play.google.com/store/apps/details?id=com.furtem.horoscope_app) · [App Store](#) |
 
+-->
+
 <!--
 | **[Application Name]** | [Short application description] | [Google Play](#) · [App Store](#) |
 -->
 
+<!--
 
 ---
 
@@ -109,6 +112,8 @@ My work focuses on full-stack development, SaaS architecture, mobile engineering
 </p>
 
 ---
+
+-->
 
 <!--
 <div align="center">
