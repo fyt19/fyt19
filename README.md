@@ -102,24 +102,13 @@ My work focuses on full-stack development, SaaS architecture, mobile engineering
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fyt19&show_icons=true&hide_border=true&theme=transparent&title_color=0D9488&icon_color=0D9488" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fyt19&layout=compact&hide_border=true&theme=transparent&title_color=0D9488" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/fyt19/fyt19/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
-</p>
-
----
-
 <p align="center">
   <b>Building. Learning. Shipping.</b>
   <br>
   <sub>Always working on something meaningful.</sub>
 </p>
+
+---
 
 <!--
 <div align="center">
